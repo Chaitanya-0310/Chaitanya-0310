@@ -1,160 +1,167 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-  <img src="./assets/banner-light.svg" width="100%" alt="Chaitanya Panchal — AI Engineer. RAG systems, agents, and the data under them.">
-</picture>
-
-<p>
-  <a href="mailto:panchalchait03@gmail.com"><b>Email</b></a> &nbsp;·&nbsp;
-  <a href="https://linkedin.com/in/chaitanyap310"><b>LinkedIn</b></a> &nbsp;·&nbsp;
-  <a href="https://chaitanya-0310.github.io/"><b>Blog</b></a> &nbsp;·&nbsp;
-  <a href="#-selected-work"><b>Work</b></a> &nbsp;·&nbsp;
-  <a href="#-experience"><b>Experience</b></a>
+<p align="center">
+  <img src="./assets/banner-desktop.svg" width="100%" alt="Chaitanya Panchal — Win95 retro desktop with animated boot screen, CRT terminal, and TODO notepad">
 </p>
 
-I'm an AI engineer who started as a data engineer, and it shows in how I build: retrieval is a data problem, agents need typed contracts, and nothing ships without an eval that can fail. Most recently I built a production RAG platform for legal research at **Kraftbase**. Before that, I built AWS pipelines on the same team.
+<p align="center">
+  <a href="mailto:panchalchait03@gmail.com"><img src="./assets/icon-email.svg" height="42" alt="Email"></a>
+  &nbsp;
+  <a href="https://linkedin.com/in/chaitanyap310"><img src="./assets/icon-linkedin.svg" height="42" alt="LinkedIn"></a>
+  &nbsp;
+  <a href="https://chaitanya-0310.github.io/"><img src="./assets/icon-blog.svg" height="42" alt="Blog"></a>
+  &nbsp;
+  <a href="https://github.com/Chaitanya-0310?tab=repositories"><img src="./assets/icon-repos.svg" height="42" alt="Repos"></a>
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/impact-dark.svg">
-  <img src="./assets/impact-light.svg" width="100%" alt="Production impact: about 85% faster legal research; RAGAS context precision 0.62 → 0.94; answer faithfulness 0.78 → 0.95; under 1.2% false refusals.">
-</picture>
+I'm an AI engineer who started as a data engineer, and it shows in how I build: retrieval is a data problem, agents need typed contracts, and nothing ships without an eval that can fail.
 
+<p align="center">
+  <img src="./assets/stats-rpg.svg" width="100%" alt="System Properties — Player Stats and Skill Tree">
+</p>
+
+<p align="center">
+  <img src="./assets/divider-pacman.svg" width="100%" alt="Animated Pac-Man and ghost divider">
+</p>
+
+## ▓▓ WHAT I LIKE TO DO ▓▓
+
+<details open>
+<summary><b>🕹️ Breaking RAG systems & writing evals</b></summary>
 <br>
+Building retrieval pipelines, hybrid search + rerankers, and RAGAS eval suites that catch my own mistakes before users do. Watching <code>recall@5</code> and <code>MRR</code> climb is my favorite co-op high score.
+</details>
 
-## ◆ Selected work
+<details>
+<summary><b>🤖 Agents with seatbelts</b></summary>
+<br>
+Designing LangGraph state machines, MCP tool layers, and human-in-the-loop approval gates. Typed contracts, independent verifiers, and systems that abstain rather than guess.
+</details>
+
+<details>
+<summary><b>🗄️ Data pipelines & clean models</b></summary>
+<br>
+Medallion lakehouses, dbt models, Kimball schemas, and idempotent SCD2 pipelines. Simplifying over-engineered data models until they actually make sense.
+</details>
+
+<details>
+<summary><b>⚙️ Industrial machine tools</b></summary>
+<br>
+Running a B2B industrial machine-tool retail business (lathes, drilling, and milling machines). CNCs and GPUs are both just machines that execute instructions.
+</details>
+
+<details>
+<summary><b>✍️ Technical writing & product archaeology</b></summary>
+<br>
+Writing deep-dive technical posts at <a href="https://chaitanya-0310.github.io/">chaitanya-0310.github.io</a> and spending way too long comparing tech tools, hardware, and architectures before picking one.
+</details>
+
+<p align="center">
+  <img src="./assets/divider-pacman.svg" width="100%" alt="Animated Pac-Man and ghost divider">
+</p>
+
+## ▓▓ SELECTED WORK ▓▓
 
 <table>
 <tr>
-<td width="50%" valign="top">
-
-### [PROOF](https://github.com/Chaitanya-0310/PROOF)
-**Agentic operations copilot for manufacturing.** When a bakery line goes down, it finds the customer orders at risk and the dough that will expire, then drafts the fix for a human to approve.
-
-`recall@5 75.0% → 87.5%` &nbsp; `MRR 0.460 → 0.658`
-
-<sub>Coordinator + 5 sub-agents · 29 tools on 5 MCP servers · Python · FastAPI · pgvector · Claude API</sub>
-
+<td width="50%" align="center">
+  <a href="https://github.com/Chaitanya-0310/PROOF">
+    <img src="./assets/card-proof.svg" width="100%" alt="PROOF — Agentic operations copilot for manufacturing">
+  </a>
 </td>
-<td width="50%" valign="top">
-
-### [TrustForge](https://github.com/Chaitanya-0310/TrustForge)
-**Security questionnaires, answered from evidence.** Every claim is bound to a quoted span in a real document, an independent verifier tries to break it, and it abstains rather than guess.
-
-`phases P0–P1 of 5 done` &nbsp; `30 offline tests`
-
-<sub>Multi-agent · triage → retrieve → draft → verify · cost ledger · Python</sub>
-
+<td width="50%" align="center">
+  <a href="https://github.com/Chaitanya-0310/TrustForge">
+    <img src="./assets/card-trustforge.svg" width="100%" alt="TrustForge — Evidence-bound security questionnaires">
+  </a>
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-### [Multi-Agent Marketing Orchestrator](https://github.com/Chaitanya-0310/Multi_Model_AI_Agent)
-**A two-week, five-person campaign workflow in about 20 minutes.** Agents plan, draft, and review against brand and compliance rules, and a human approves at each gate.
-
-`14-node StateGraph` &nbsp; `4 HITL interrupts`
-
-<sub>LangGraph · ChromaDB RAG · Langfuse tracing · Guardrails AI · Streamlit</sub>
-
+<td width="50%" align="center">
+  <a href="https://github.com/Chaitanya-0310/Multi_Model_AI_Agent">
+    <img src="./assets/card-marketing.svg" width="100%" alt="Multi-Agent Marketing Orchestrator">
+  </a>
 </td>
-<td width="50%" valign="top">
-
-### [Yukon Population Health Analytics](https://github.com/Chaitanya-0310/Yukon_Data_Analytics)
-**Federal health data → a public-health dashboard.** Data from CIHI, PHAC, and StatCan, with outbreak detection and Holt-Winters forecasts. [Live demo ↗](https://yukon-health-dataanalytics.streamlit.app/)
-
-`17 dbt models` &nbsp; `78 tests` &nbsp; `53+ KPIs`
-
-<sub>dbt · PostgreSQL/Supabase · Streamlit · Plotly · statsmodels</sub>
-
+<td width="50%" align="center">
+  <a href="https://github.com/Chaitanya-0310/Yukon_Data_Analytics">
+    <img src="./assets/card-yukon.svg" width="100%" alt="Yukon Population Health Analytics">
+  </a>
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-### [AWS Data Engineering Platform](https://github.com/Chaitanya-0310/AWS-Data-Architecture)
-**A full event-driven AWS lakehouse that runs locally.** Ingestion, a Bronze/Silver/Gold medallion on S3, Step Functions, and observability, all on an emulator, with no AWS account needed.
-
-`one-command start` &nbsp; `infra as code`
-
-<sub>AWS CDK · Kinesis · Lambda · Airflow · DynamoDB · Docker</sub>
-
+<td width="50%" align="center">
+  <a href="https://github.com/Chaitanya-0310/AWS-Data-Architecture">
+    <img src="./assets/card-aws.svg" width="100%" alt="AWS Data Engineering Platform">
+  </a>
 </td>
-<td width="50%" valign="top">
-
-### [Retail Demand Forecasting](https://github.com/Chaitanya-0310/retail-demand-forecasting)
-**How much will we sell, and what does a promo do to margin?** SKU × region forecasts, price elasticity, and a promo what-if simulator, all validated against a known ground truth.
-
-`SARIMAX` &nbsp; `log-log OLS + XGBoost/SHAP`
-
-<sub>Python · statsmodels · XGBoost · Streamlit</sub>
-
+<td width="50%" align="center">
+  <a href="https://github.com/Chaitanya-0310/retail-demand-forecasting">
+    <img src="./assets/card-retail.svg" width="100%" alt="Retail Demand Forecasting">
+  </a>
 </td>
 </tr>
 </table>
 
 <details>
-<summary><b>In the lab</b>: early-stage builds</summary>
+<summary><b>▓ INSERT COIN — BONUS STAGE ▓</b> (early-stage builds)</summary>
 <br>
 
-| Project | What it is |
+| Cartridge | Contents |
 | --- | --- |
-| [FinSentry](https://github.com/Chaitanya-0310/FinSentry) | Synthetic-data financial-crime MVP: replayed transactions, quarantine, explainable AML rules, auditable cases. Kafka · PostgreSQL · NetworkX |
-| [AtlasIQ](https://github.com/Chaitanya-0310/AtlasIQ) | Evidence-grounded document intelligence for Canadian public-health reports. FastAPI · MinIO · n8n |
-| [StockRAG](https://github.com/Chaitanya-0310/StockRAG-AI-Assistant) | RAG financial assistant with LSTM / Prophet / XGBoost forecasts and an idempotent ETL. pgvector · FastAPI |
+| [FinSentry](https://github.com/Chaitanya-0310/FinSentry) | Synthetic-data AML MVP: replayed transactions, quarantine, explainable rules. `Kafka · PostgreSQL · NetworkX` |
+| [AtlasIQ](https://github.com/Chaitanya-0310/AtlasIQ) | Evidence-grounded document intelligence for Canadian public-health reports. `FastAPI · MinIO · n8n` |
+| [StockRAG](https://github.com/Chaitanya-0310/StockRAG-AI-Assistant) | RAG financial assistant with LSTM / Prophet / XGBoost forecasts. `pgvector · FastAPI` |
 | [taskmaster-api](https://github.com/Chaitanya-0310/taskmaster-api) | FastAPI service shipped with Docker, Kubernetes manifests, and GitHub Actions CI. |
 
 </details>
 
-## ◆ How I build a RAG system
-
-The retrieval and safety path behind the production numbers above.
+## ▓▓ HOW I BUILD A RAG SYSTEM ▓▓
 
 ```mermaid
 flowchart LR
-    Q([Question]) --> G1{{Input guardrails<br/>PII · Llama Guard · injection}}
-    G1 --> H[Hybrid retrieval<br/>dense + BM25]
-    H --> R[Cross-encoder<br/>rerank]
-    R --> P[Parent-section<br/>expansion]
-    P --> L[LLM with<br/>typed output schema]
-    L --> C{Citations<br/>verified?}
-    C -- yes --> A([Answer + sources])
+    Q([PLAYER 1<br/>QUESTION]) --> G1{{GUARD TOWER<br/>PII · Llama Guard · injection}}
+    G1 --> H[HYBRID SPELL<br/>dense + BM25]
+    H --> R[RERANK<br/>cross-encoder]
+    R --> P[EXPAND<br/>parent sections]
+    P --> L[LLM<br/>typed output schema]
+    L --> C{CITATIONS<br/>VERIFIED?}
+    C -- yes --> A([VICTORY<br/>answer + sources])
     C -- no --> L
-    E[(Labeled eval set<br/>RAGAS)] -. gates every change .-> H
+    E[(EVAL SET<br/>RAGAS)] -. gates every change .-> H
     E -.-> L
     classDef accent stroke:#E8622C,stroke-width:2px;
     class G1,C accent
 ```
 
-## ◆ Experience
+## ▓▓ INVENTORY ▓▓
 
-**AI/Data Engineer** · Freelance &nbsp;<sub>Apr 2025 – current · Remote</sub>
-<br>End-to-end legal-research RAG platform (LangChain, GPT-4o, Milvus, PostgreSQL) with cited answers. Parent-child hybrid retrieval and reranking, version-aware clause mapping for multi-year amendments, PII and prompt-injection guardrails under 45 ms added P90, Pydantic structured outputs, and context pruning that cut tokens 42%.
+<p align="center">
+  <img src="./assets/inventory-grid.svg" width="100%" alt="30-slot tool inventory grid">
+</p>
 
-**Data Engineer** · Kraftbase &nbsp;<sub>Jan 2023 – Dec 2023 · Vadodara</sub>
-<br>Event-driven Lambda validation that cut manual data intervention 50%. Metadata-driven Airflow (MWAA) DAGs shipped through GitHub Actions. Kimball redesign with partitioned Parquet: Redshift 35% faster and 60% cheaper. Idempotent SCD2 across 4+ sources.
+## ▓▓ RECENT BLOG POSTS ▓▓
 
-**Data Analyst Intern** · Kintu Designs &nbsp;<sub>Jun 2022 – Dec 2022 · Gujarat</sub>
-<br>Reverse-engineered legacy datasets to find recurring quality issues. Built Power BI KPI dashboards for operations managers.
+<!-- BLOG-POST-LIST:START -->
+- Visit [chaitanya-0310.github.io](https://chaitanya-0310.github.io/) for the latest posts (auto-populated once `.github/workflows/blog-feed.yml` runs).
+<!-- BLOG-POST-LIST:END -->
 
-## ◆ Toolbox
+## ▓▓ SYSTEM PROPERTIES ▓▓
 
-| | |
-| --- | --- |
-| **AI & LLM** | LangGraph · LangChain · MCP · RAG · RAGAS evals · Milvus · pgvector · ChromaDB · Guardrails AI · Llama Guard · Langfuse |
-| **Application** | Python · FastAPI · Pydantic · pytest · SQL · Bash |
-| **Data** | PySpark · Glue · dbt · Airflow · Redshift · Databricks · Kimball modeling · SCD2 · medallion |
-| **Platform** | AWS · Azure · Docker · Kubernetes · Terraform · GitHub Actions |
-| **Automation** | n8n · Zapier · Make · LangFlow |
+```text
+┌─[ EDUCATION & CERTIFICATIONS ]────────────────────────────────────────────────┐
+│ ▸ M.A.C., Applied Computing ............. University of Windsor · 2025        │
+│ ▸ B.Tech, Computer Science & Eng ........ CHARUSAT · 2023                     │
+├───────────────────────────────────────────────────────────────────────────────┤
+│ ▸ CERTS: dbt Fundamentals · Databricks Lakehouse & GenAI Fundamentals         │
+│          Snowflake Hands-on Essentials · Apache Airflow Fundamentals          │
+│          Microsoft Fabric End-to-End Analytics                                │
+└───────────────────────────────────────────────────────────────────────────────┘
+```
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cfastapi%2Cpostgres%2Credis%2Cdocker%2Ckubernetes%2Caws%2Cazure%2Cterraform%2Cgithubactions&theme=dark&perline=10">
-  <img src="https://skillicons.dev/icons?i=py%2Cfastapi%2Cpostgres%2Credis%2Cdocker%2Ckubernetes%2Caws%2Cazure%2Cterraform%2Cgithubactions&theme=light&perline=10" alt="Python, FastAPI, PostgreSQL, Redis, Docker, Kubernetes, AWS, Azure, Terraform, GitHub Actions">
-</picture>
-
-## ◆ Background
-
-**M.A.C., Applied Computing**, University of Windsor · 2025 &nbsp;&nbsp;|&nbsp;&nbsp; **B.Tech, Computer Science & Engineering**, CHARUSAT · 2023
-
-<sub>Certifications: dbt Fundamentals · Databricks Lakehouse Fundamentals · Databricks Generative AI Fundamentals · Snowflake Hands-on Essentials: Data Warehousing · Apache Airflow Fundamentals · Microsoft Fabric End-to-End Analytics</sub>
+<details>
+<summary><b>🎮 ↑ ↑ ↓ ↓ ← → ← → B A</b></summary>
+<br>
+<code>CHEAT CODE ACTIVATED: +30 LIVES · UNLIMITED EVAL RUNS · ZERO HALLUCINATIONS</code>
+<br><br>
+Thanks for scrolling all the way down. If you're building RAG systems, agents, or data platforms, feel free to reach out.
+</details>
 
 <br>
 
@@ -163,4 +170,8 @@ flowchart LR
   <img src="https://raw.githubusercontent.com/Chaitanya-0310/Chaitanya-0310/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution graph being eaten by a snake">
 </picture>
 
-<sub>Writing about what I learn while building at <a href="https://chaitanya-0310.github.io/">chaitanya-0310.github.io</a>.</sub>
+<p align="center">
+  <a href="https://chaitanya-0310.github.io/">
+    <img src="./assets/footer-win95.svg" width="100%" alt="Press Start to continue — chaitanya-0310.github.io — 1UP">
+  </a>
+</p>
